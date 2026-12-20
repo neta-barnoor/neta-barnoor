@@ -10,7 +10,7 @@ I've been working hands-on with drones since 2019 (IDF UAV team lead, VLOS-licen
 | --- | --- | --- |
 | [Statistical Signal Processing](https://github.com/neta-barnoor/statistical-signal-processing) | Kalman vs. Wiener filtering, with a derivation showing how they relate, plus PSD estimation methods | Python |
 | [YOLO26 vs YOLO11 on VisDrone](https://github.com/Tommergo/yolo26-vs-yolo11-visdrone) | Team project: fine-tuned and compared two object detectors on drone imagery and tested the paper's claims with paired bootstrap | Python, PyTorch |
-| PID control for drones *(coming soon)* | MATLAB simulation comparing P, PI, PD and PID controllers on a drone roll axis | MATLAB |
+
 
 More projects are on the way. I add new ones regularly.
 
