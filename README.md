@@ -1,16 +1,15 @@
-## Hi there 👋
+Hi, I'm Neta 👋
+4th-year Electrical Engineering student at Bar-Ilan University, specializing in Signal Processing & Electro-Optics. I'm interested in signal processing algorithms for real-world systems: estimation, filtering, image processing and computer vision. I've been working hands-on with drones since 2019 (IDF UAV team lead, VLOS-licensed drone pilot), and many of my projects connect the math to things that fly.
 
-<!--
-**neta-barnoor/neta-barnoor** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Projects
+Project	What it's about	Tools
+Statistical Signal Processing	Kalman vs. Wiener filtering, with a derivation showing how they relate, plus PSD estimation methods	Python
+YOLO26 vs YOLO11 on VisDrone	Team project: fine-tuned and compared two object detectors on drone imagery and tested the paper's claims with paired bootstrap	Python, PyTorch
+PID control for drones (coming soon)	MATLAB simulation comparing P, PI, PD and PID controllers on a drone roll axis	MATLAB
+More projects are on the way. I add new ones regularly.
 
-Here are some ideas to get you started:
+Toolbox
+Python · MATLAB · Linux · Git · AI-assisted development (Claude, Copilot) · lab equipment (oscilloscopes, spectrum analyzers, signal generators)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Contact
+LinkedIn · Netabarnoor@gmail.com
