@@ -1,4 +1,4 @@
-# Hi, I'm Neta 👋
+# Hi, I'm Neta 
 
 4th-year Electrical Engineering student at **Bar-Ilan University**, specializing in **Signal Processing & Electro-Optics**.
 I'm interested in signal processing algorithms for real-world systems: estimation, filtering, image processing and computer vision.
